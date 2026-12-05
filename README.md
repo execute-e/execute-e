@@ -5,23 +5,17 @@
   <img src="https://skillicons.dev/icons?i=ts,nestjs,nextjs,prisma,postgres,redis,docker,tailwind" alt="Tech stack" />
 </p>
 
-<br>
+<h2 align="center">My projects</h3>
 
-<h3 align="center">My projects</h3>
-
-<p align="center">
+<h3 align="center">
   <a href="https://mediarate.co"><b>🎬 Mediarate</b></a>
 </p>
-
-<br>
 
 <h3 align="center">GitHub stats</h3>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=execute-e&theme=github-dark-blue&hide_border=true" alt="GitHub streak" />
 </p>
-
-<br>
 
 <h3 align="center">Contacts</h3>
 
