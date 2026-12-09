@@ -5,6 +5,12 @@
   <img src="https://skillicons.dev/icons?i=ts,nestjs,nextjs,prisma,postgres,redis,docker,tailwind" alt="Tech stack" />
 </p>
 
+<h2 align="center">About me</h2>
+
+<h3 align="center">
+  <a href="https://onodera-five.vercel.app"><b>🌐 Portfolio</b></a>
+</h3>
+
 <h2 align="center">My projects</h3>
 
 <h3 align="center">
